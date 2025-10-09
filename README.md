@@ -15,5 +15,5 @@ These libraries are:
 
 
 Current roadmap if the project is to be picked up again:
-[ ] LSCM rendering for textures
-[ ] Impulse based physics
+[] LSCM rendering for textures
+[] Impulse based physics
